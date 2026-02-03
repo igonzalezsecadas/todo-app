@@ -1,3 +1,4 @@
+// Clase que parsea una linea de texto proveniente del cliente y establece una instrucción y un contenido en caso de haberlo
 public class Request {
     public String instruction;
     public String content;

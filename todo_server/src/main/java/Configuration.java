@@ -8,6 +8,7 @@ public class Configuration {
     public String host;
     public int max_licenses;
 
+    // Se crea un objeto Configuracion a partir de un nombre de archivo, del que se cargan las propiedades.
     Configuration(String filename) throws IOException {
         FileInputStream fis = new FileInputStream(new File(filename));
         Properties properties = new Properties();
